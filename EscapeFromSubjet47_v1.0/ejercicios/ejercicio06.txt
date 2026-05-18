@@ -1,0 +1,8 @@
+Un pato tiene dos patos delante,
+dos detrás y uno en el medio.
+¿Cuántos patos hay en total?
+a) 3
+b) 4
+c) 5
+d) 6
+1

@@ -1,0 +1,8 @@
+Una palabra tiene 5 letras.
+Si le quitás dos,
+te queda 1 (una). ¿Qué palabra es?
+a) Siete
+b) Tres
+c) Cinco
+d) Nueve
+3

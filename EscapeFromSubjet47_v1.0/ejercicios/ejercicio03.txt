@@ -1,0 +1,8 @@
+Un tren viaja a 60 km/h durante 2 horas.
+Luego a 90 km/h durante 1 hora.
+¿Cuál es la distancia total recorrida?
+a) 150 km
+b) 180 km
+c) 210 km
+d) 250 km
+3

@@ -1,0 +1,8 @@
+En una granja hay ovejas y gallinas. 
+En total 10 cabezas y 28 patas. 
+¿Cuántas ovejas hay?
+a) 3
+b) 4
+c) 6
+d) 7
+4

@@ -1,0 +1,8 @@
+En una mesa hay 5 vasos.
+Cada vaso contiene 2 cucharas.
+¿Cuántas cucharas hay en total?
+a) 7
+b) 8
+c) 9
+d) 10
+4

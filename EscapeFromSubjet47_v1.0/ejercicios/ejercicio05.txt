@@ -1,0 +1,8 @@
+Si hoy es martes,
+¿qué día será dentro de 100 días?
+Pensá en el ciclo semanal.
+a) Jueves
+b) Viernes
+c) Sábado
+d) Domingo
+4

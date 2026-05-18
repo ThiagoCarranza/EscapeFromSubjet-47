@@ -1,0 +1,43 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "Proyecto.tmx",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "Todos los archivos (*)",
+    "fileStates": {
+        "Proyecto.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 222,
+                "y": 121
+            }
+        },
+        "lvl1.tsx": {
+            "scaleInDock": 4,
+            "scaleInEditor": 4
+        }
+    },
+    "last.imagePath": "C:/Users/Thiago/Pictures/Juego",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "Proyecto.tmx",
+        "lvl1.tsx"
+    ],
+    "project": "Proyecto.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "lvl1.tsx",
+        "Proyecto.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

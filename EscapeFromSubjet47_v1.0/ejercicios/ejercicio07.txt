@@ -1,0 +1,8 @@
+Pedro tiene el doble de edad que Ana.
+Si entre ambos suman 30 años,
+¿qué edad tiene Pedro?
+a) 10
+b) 15
+c) 20
+d) 25
+3

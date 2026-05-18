@@ -1,0 +1,8 @@
+En un grupo hay 3 gatos,
+cada gato ve a 2 gatos más.
+¿Cuántos gatos hay en total?
+a) 2
+b) 3
+c) 4
+d) 6
+2
